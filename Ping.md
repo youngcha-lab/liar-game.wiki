@@ -2,7 +2,7 @@ GET /api/ping
 
 Request
 ```
-empty
+// empty
 ```
 
 Response
