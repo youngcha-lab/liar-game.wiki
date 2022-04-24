@@ -7,7 +7,7 @@ empty
 
 Response
 ```
-200 OK
+// 200 OK
 {
     "room" : {
         "roomCode" : "asdf1234asdf1234",
