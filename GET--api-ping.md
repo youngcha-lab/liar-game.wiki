@@ -1,5 +1,11 @@
 GET /api/ping
 
-Request : empty
+Request
+```
+empty
+```
 
-Response : pong
+Response
+```
+pong
+```
